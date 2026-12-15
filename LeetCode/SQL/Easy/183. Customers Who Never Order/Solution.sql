@@ -1,2 +1,5 @@
 # Write your MySQL query statement below
-select customers.name as Customers from customers left join orders on customers.id = orders.customerid where orders.customerId is null
+select name as Customers from Customers where name not in 
+(select c.name
+from Customers c join Orders o 
+on c.id = o.customerId)
