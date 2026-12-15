@@ -1,3 +1,2 @@
 # Write your MySQL query statement below
-select class 
-from (select *,count(class) as c from Courses) as cnn
+select class from Courses group by class having count(class) >= 5;
