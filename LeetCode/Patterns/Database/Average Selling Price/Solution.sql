@@ -7,9 +7,9 @@
 
 select p.product_id, 
 case 
-    when sum(u.units) is null
-    then 0
-    else round(sum(p.price * u.units)/sum(units),2)  end
+    when sum(u.units) > 0
+    then round(sum(p.price * u.units)/sum(units),2)
+    else 0 end
     as average_price
 from Prices p left join UnitsSold u 
 on p.product_id = u.product_id 
