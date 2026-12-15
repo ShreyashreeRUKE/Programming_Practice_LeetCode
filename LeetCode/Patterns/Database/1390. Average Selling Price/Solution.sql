@@ -1,10 +1,4 @@
 # Write your MySQL query statement below
-#select p.product_id, avg() from
-#select * 
-#from Prices p join UnitsSold u on p.product_id = u.product_id 
-#group by product_id
-
-
 select p.product_id, 
 case 
     when sum(u.units) > 0
