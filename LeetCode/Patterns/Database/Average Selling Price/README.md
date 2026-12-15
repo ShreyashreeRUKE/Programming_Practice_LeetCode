@@ -1,6 +1,6 @@
 # 📝 Average Selling Price (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/average-selling-price)
+🔗 [Problem Link](https://leetcode.com/problems/average-selling-price/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-SQL-blue)
 
