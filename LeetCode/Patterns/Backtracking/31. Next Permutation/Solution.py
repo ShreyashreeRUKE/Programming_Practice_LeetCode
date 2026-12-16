@@ -1,6 +1,5 @@
 class Solution:
     def nextPermutation(self, nums: list[int]) -> None:
-        # idea ta bujhte parle bolo then procede korbo, na bujhte parleo bolo :)
         
         n = len(nums)
         #Step 1: Find the first deccresing element from the right side 312
