@@ -1,8 +1,8 @@
 # 📝 Average Time of Process per Machine (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/average-time-of-process-per-machine/?roomId=REjLKj)
+🔗 [Problem Link](https://leetcode.com/problems/average-time-of-process-per-machine/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Plaintext-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-SQL-blue)
 
 ### 💡 Tags
 Database
