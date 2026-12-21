@@ -1,6 +1,6 @@
 # 📝 Maximum Product of Two Digits (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/maximum-product-of-two-digits/?envType=daily-question&envId=2026-12-16)
+🔗 [Problem Link](https://leetcode.com/problems/maximum-product-of-two-digits)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
