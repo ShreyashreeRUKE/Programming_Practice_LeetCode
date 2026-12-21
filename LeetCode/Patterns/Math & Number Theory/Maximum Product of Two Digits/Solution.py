@@ -1,7 +1,7 @@
 class Solution:
     def maxProduct(self, n: int) -> int:
         num = n
-        ans = 1
+        ans = []
         while num > 0:
             r = num%10
             ans *= r
