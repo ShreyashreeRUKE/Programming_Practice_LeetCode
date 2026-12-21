@@ -1,10 +1,13 @@
 class Solution:
     def maxProduct(self, n: int) -> int:
         num = n
-        ans = 1
+        ans = []
+        res = 1
         while num > 0:
             r = num%10
-            ans *= r
+            ans.append(r)
             num = num//10
-        return ans
-
+        ans.sort(reverse = True)
+        for i in range(2):
+            res *= ans[i]
+        return res
