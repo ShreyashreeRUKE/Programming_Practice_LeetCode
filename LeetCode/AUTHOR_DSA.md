@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 7 / 238 (2.9%)
+- **Completed:** 8 / 238 (3.4%)
 
 ---
 
@@ -100,7 +100,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Sort Array by Parity
 - [ ] Squares of a Sorted Array
 - [ ] Third Maximum Number
-- [ ] Maximum Product of Three Numbers
+- [x] [Maximum Product of Three Numbers](./Python/Easy/Maximum Product of Three Numbers/)
 - [ ] Largest Number At Least Twice of Others
 - [ ] Smallest Range I
 
