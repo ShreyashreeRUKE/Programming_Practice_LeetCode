@@ -5,7 +5,7 @@
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
-Array, Dynamic Programming
+No tags found
 
 ### 🚀 Performance
 - **Runtime:** N/A
